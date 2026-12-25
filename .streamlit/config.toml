@@ -1,0 +1,14 @@
+[server]
+headless = true
+runOnSave = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#00f5d4"
+backgroundColor = "#060913"
+secondaryBackgroundColor = "#0b1124"
+textColor = "#e6edf3"
+font = "sans serif"
